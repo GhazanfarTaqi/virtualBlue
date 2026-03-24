@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+websockets
+aiortc
+opencv-python
+av
+numpy
+
